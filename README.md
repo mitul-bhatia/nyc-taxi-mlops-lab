@@ -1,3 +1,5 @@
+![NYC Taxi MLOps](docs/banner.svg)
+
 # NYC taxi trip duration: my build
 
 (The lab handout this started from is kept below, unchanged, under "About the lab".)

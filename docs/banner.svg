@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="NYC Taxi MLOps">
+<rect width="1200" height="260" fill="#0B1F4B"/>
+<text x="60" y="135" font-family="Georgia, 'Times New Roman', serif" font-size="76" fill="#F6F3EC">NYC Taxi MLOps</text>
+<rect x="60" y="165" width="120" height="3" fill="#C9A227"/>
+<text x="60" y="210" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#F6F3EC" fill-opacity="0.85">Trip-duration model, stub to production-shaped.</text>
+<circle cx="1110" cy="130" r="8" fill="#0F7B5F"/>
+</svg>
