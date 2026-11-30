@@ -1,3 +1,22 @@
+# NYC taxi trip duration: my build
+
+(The lab handout this started from is kept below, unchanged, under "About the lab".)
+
+A static median is a poor way to quote a trip time. Over two days I built the pipelines that predict one properly and keep it honest in production: data, model, deploy, then monitoring and operations.
+
+What I made, in the order I made it
+- Data pipeline with quality checks and a fixed training window
+- Model pipeline gated by a promotion check, so a worse model cannot ship
+- Deploy pipeline on AWS with Terraform, images tagged by a scheme I chose, and a blue/green switch
+- Service level targets and a series budget for the monitoring
+- A restore runbook
+
+Fifteen short decision records in decisions/ explain each choice and what I gave up. Start with 010-promotion-gate and 013-bluegreen-switch.
+
+[Results: error vs the static median baseline, from the repo's evaluation output. To pull before merge.]
+
+## About the lab
+
 # NYC taxi trip-duration: from stub to production-shaped ML system
 
 A ride-hailing app quotes trip times with a static median. Product wants predicted durations, plus a support assistant that explains them. Over two days you build the data, model and deploy pipelines, then operate and extend them.
